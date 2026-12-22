@@ -25,7 +25,7 @@ export default function HeroProfileCard() {
         </div>
 
         <p className="font-serif-body text-[11px] text-neutral-400 leading-relaxed">
-          I started coding around age 11 with batch scripts, then moved through Java to C#. ProTV Converter was the first project I shared and maintained for others. Younger me would be proud of how far that curiosity has taken me.
+          I started coding around age 9 with batch scripts, then moved through Java to C#. ProTV Converter was the first project I shared and maintained for others. Younger me would be proud of how far that curiosity has taken me.
         </p>
 
         <div className="flex items-center gap-5">
